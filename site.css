@@ -193,7 +193,8 @@ footer { background: var(--wine-deep); color: #eadcd2; padding: 40px var(--gutte
   .stage:nth-of-type(even) .stage-text { padding-left: 0; }
   .seal, .stage:nth-of-type(even) .seal { position: absolute; justify-self: start; left: -52px; top: -6px; width: 64px; height: 64px; translate: 0 0; }
   .stage-text { padding-left: 20px !important; min-height: 64px; }
-  .stage .phone { margin-top: 32px; width: min(100%, 290px); }
+  /* Same indent as the text, so the pilgrim's medal on the line clears the phone. */
+  .stage .phone { margin-top: 32px; margin-left: 20px; width: min(100% - 20px, 290px); }
   .own-in, .styles-in, .plan-grid { grid-template-columns: minmax(0, 1fr); }
   .picker { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 8px; }
   .picker .glyph { height: 86px; }
