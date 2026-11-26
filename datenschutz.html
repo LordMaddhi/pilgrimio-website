@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilgrimio – Datenschutz / Privacy</title>
+<meta name="description" content="Datenschutzerklärung der App Pilgrimio / Privacy Policy of the Pilgrimio app">
+<meta name="theme-color" content="#682d38">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css?v=11">
+<style>
+  .policy { font-size: clamp(1.05rem, 1rem + .2vw, 1.15rem); line-height: 1.62; }
+  .policy h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.6rem); margin: 0 0 .8rem; }
+  .policy h2 { font-size: clamp(1.5rem, 1.3rem + .8vw, 1.9rem); margin: 3rem 0 .7rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+  .policy h3 { font-size: 1.3rem; margin: 2rem 0 .4rem; }
+  .policy h2, .policy h3 { scroll-margin-top: 20px; }
+  .policy p, .policy ul, .policy address, .policy .table { margin: 0 0 .9rem; }
+  .policy ul { padding-left: 1.2em; }
+  .policy li { margin: .25rem 0; }
+  .policy li::marker { color: var(--wine); }
+  .policy a { color: var(--wine); overflow-wrap: anywhere; }
+  .policy address { font-style: normal; }
+  .policy .meta { color: var(--ink-soft); font-size: .95em; }
+  .policy .summary { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.2rem; margin: 1.6rem 0; }
+  .policy .table { overflow-x: auto; }
+  .policy table { border-collapse: collapse; width: 100%; font-size: .94em; }
+  .policy th, .policy td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid var(--line); }
+  .policy th { color: var(--ink-soft); font-weight: 600; }
+  .policy td:first-child { font-weight: 600; min-width: 9em; }
+  .policy .toc { border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.2rem; margin: 1.6rem 0; background: var(--paper); }
+  .policy .toc-title { margin: 0 0 .4rem; font: 1.3rem/1.2 var(--display); }
+  .policy .toc ol { margin: 0; padding-left: 1.4em; }
+  .policy .toc ol.sub { list-style: none; padding-left: .6em; font-size: .94em; }
+  .policy .toc a { text-decoration: none; }
+  .policy .toc a:hover { text-decoration: underline; }
+  .switch { display: inline-flex; border: 1.5px solid rgb(245 241 233 / .55); border-radius: 999px; overflow: hidden; }
+  .switch button { min-height: 44px; background: none; border: 0; color: var(--cream); padding: 0 16px; font: 600 1rem var(--text); cursor: pointer; }
+  .switch button[aria-pressed="true"] { background: var(--cream); color: var(--wine); }
+  .switch button:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="cloth legal-top">
+  <header class="top">
+    <a class="brand" href="./">
+      <svg viewBox="150 80 222 310" fill="none" stroke="currentColor" stroke-width="15" aria-hidden="true"><g transform="translate(-5 40)"><path d="M166 347V207Q166 150 261 116Q356 150 356 207V347Z"/><path d="M219 347V213A38 38 0 0 1 295 213A38 38 0 0 1 257 251H219"/><path d="M261 116V52M238 76H284"/><path d="M280 347V307A21 21 0 0 1 322 307V347" stroke-width="12"/></g></svg>
+      Pilgrimio
+    </a>
+    <div class="switch" role="group" aria-label="Sprache / Language">
+      <button type="button" data-set="de" aria-pressed="true">Deutsch</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+</div>
+<main class="legal policy">
+
+<!-- ===================== DEUTSCH ===================== -->
+<article lang="de" data-lang="de">
+<h1>Datenschutzerklärung für die App „Pilgrimio“</h1>
+<p class="meta">Erstellt am: 5. November 2026<br>Zuletzt aktualisiert: 20. November 2026</p>
+<nav class="toc" aria-label="Inhalt"><p class="toc-title">Inhalt</p><ol>
+<li><a href="#de-1">Verantwortlicher</a></li>
+<li><a href="#de-2">Grundsatz: Speicherung ausschließlich auf Ihrem Gerät</a></li>
+<li><a href="#de-3">Berechtigungen der App</a></li>
+<li><a href="#de-4">Verbindungen zu Diensten Dritter (Karten, Kirchendaten, Ortssuche, Wikipedia)</a><ol class="sub">
+<li><a href="#de-4-1">4.1 Kartenkacheln – OpenFreeMap</a></li>
+<li><a href="#de-4-2">4.2 Kirchendaten – GitHub Pages</a></li>
+<li><a href="#de-4-3">4.3 Kirchendaten – Overpass API (OpenStreetMap)</a></li>
+<li><a href="#de-4-4">4.4 Ortssuche – Nominatim und Photon</a></li>
+<li><a href="#de-4-5">4.5 Artikel und Bilder – Wikipedia, Wikidata, Wikimedia Commons</a></li>
+<li><a href="#de-4-6">4.6 Externe Links</a></li>
+</ol></li>
+<li><a href="#de-5">Sicherung (Backup) und Wiederherstellung</a></li>
+<li><a href="#de-6">Teilen und Export</a></li>
+<li><a href="#de-7">In-App-Käufe</a></li>
+<li><a href="#de-8">App-Stores (Download und Updates)</a></li>
+<li><a href="#de-9">Technische Grundlage (Flutter und Open-Source-Bibliotheken)</a></li>
+<li><a href="#de-10">Kontaktaufnahme per E-Mail</a></li>
+<li><a href="#de-11">Kinder</a></li>
+<li><a href="#de-12">Datensicherheit</a></li>
+<li><a href="#de-13">Keine automatisierte Entscheidungsfindung</a></li>
+<li><a href="#de-14">Ihre Rechte</a></li>
+<li><a href="#de-15">Änderungen dieser Datenschutzerklärung</a></li>
+<li><a href="#de-16">Diese Website</a></li>
+</ol></nav>
+
+<p>Diese Datenschutzerklärung informiert Sie darüber, welche personenbezogenen Daten bei der Nutzung der mobilen App „Pilgrimio“ (Android und iOS, im Folgenden „App“) sowie beim Besuch dieser Website (Abschnitt 16) verarbeitet werden, zu welchen Zwecken, auf welcher Rechtsgrundlage und welche Rechte Ihnen zustehen (Art. 13 und 14 Datenschutz-Grundverordnung, DSGVO).</p>
+
+<p class="summary"><strong>Das Wichtigste in Kürze:</strong> Pilgrimio hat kein Benutzerkonto, keinen eigenen Server, keine Werbung, kein Tracking und keine Analyse- oder Absturzberichtsdienste. Alle Inhalte, die Sie in der App erfassen (Kirchen, Besuche, Fotos, Notizen, Bewertungen, Listen), werden ausschließlich lokal auf Ihrem Gerät gespeichert. Daten verlassen Ihr Gerät nur, wenn die App Karten- und Kirchendaten aus dem Internet lädt, wenn Sie Wikipedia-Inhalte zu einer Kirche aufrufen, wenn Sie nach Orten suchen, wenn die Systemsicherung Ihres Betriebssystems aktiv ist, wenn Sie selbst eine Sicherung in einen Cloud-Speicher oder auf einen WebDAV-Server einrichten, wenn Sie Inhalte teilen oder wenn Sie einen In-App-Kauf tätigen.</p>
+
+<h2 id="de-1">1. Verantwortlicher</h2>
+<p>Verantwortlicher im Sinne von Art. 4 Nr. 7 DSGVO ist:</p>
+<address>maddhi.media – Matthias Peter Nowak<br>c/o Impressumservice Dein-Impressum<br>Stettiner Str. 41<br>35410 Hungen<br>Deutschland</address>
+<p>E-Mail: <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a></p>
+<p>Ein Datenschutzbeauftragter ist nicht benannt, da hierzu keine gesetzliche Pflicht besteht (Art. 37 DSGVO, § 38 BDSG). Bei Fragen zum Datenschutz können Sie sich jederzeit an die oben genannte E-Mail-Adresse wenden.</p>
+
+<h2 id="de-2">2. Grundsatz: Speicherung ausschließlich auf Ihrem Gerät</h2>
+<p>Die App speichert alle Inhalte, die Sie anlegen, in einer lokalen Datenbank und im geschützten App-Speicher Ihres Geräts. Dazu gehören insbesondere:</p>
+<ul>
+<li>von Ihnen angelegte oder gespeicherte Kirchen, Besuche (einschließlich Datum bzw. Monat oder Jahr), Bewertungen, Notizen, Schlagwörter, Sammlungen und Wunschlisten,</li>
+<li>Fotos, die Sie mit der Kamera aufnehmen oder aus Ihrer Galerie auswählen (diese werden komprimiert und als Kopie im App-Speicher abgelegt),</li>
+<li>App-Einstellungen, Erfolge und Statistiken,</li>
+<li>ein Zwischenspeicher (Cache) für Karten- und Kirchendaten.</li>
+</ul>
+<p>Der Anbieter hat <strong>keinen Zugriff</strong> auf diese Daten; sie werden nicht an ihn übermittelt. Wenn Sie die App deinstallieren oder die App-Daten in den Systemeinstellungen löschen, werden diese Daten von Ihrem Gerät entfernt. Über die Speicherdauer entscheiden somit Sie selbst.</p>
+<p><strong>Zugangsdaten</strong> für einen WebDAV-Server (Serveradresse, Benutzername, Passwort) werden nicht in der allgemeinen Datenbank, sondern verschlüsselt im sicheren Schlüsselspeicher des Betriebssystems abgelegt (Android Keystore bzw. iOS Keychain). Sie werden ausschließlich verwendet, um eine Verbindung zu dem von Ihnen angegebenen Server herzustellen, und weder an den Anbieter noch an sonstige Dritte übermittelt.</p>
+<p>Diese Daten verbleiben unter Ihrer alleinigen Kontrolle auf Ihrem Gerät; der Anbieter erhebt, speichert oder verarbeitet sie nicht. Die Speicherung von Informationen auf Ihrem Endgerät und der Zugriff darauf sind für die von Ihnen ausdrücklich gewünschten Funktionen unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).</p>
+<p>Sie sind weder gesetzlich noch vertraglich verpflichtet, personenbezogene Daten bereitzustellen. Ohne Internetverbindung können Karten, Kirchendaten und Ortssuche nicht geladen werden; ohne Standortfreigabe entfallen standortbezogene Funktionen. Alle übrigen Funktionen bleiben nutzbar.</p>
+
+<h2 id="de-3">3. Berechtigungen der App</h2>
+<p>Die App fragt nur Berechtigungen an, die für eine bestimmte Funktion erforderlich sind. Sie können jede Berechtigung jederzeit in den Systemeinstellungen Ihres Geräts widerrufen; die übrigen Funktionen der App bleiben nutzbar.</p>
+<div class="table"><table>
+<thead><tr><th>Berechtigung</th><th>Zweck</th></tr></thead>
+<tbody>
+<tr><td>Standort (während der Nutzung)</td><td>Anzeige Ihrer Position auf der Karte, Anzeige von Kirchen in Ihrer Nähe, Vorschläge für Besuche.</td></tr>
+<tr><td>Standort im Hintergrund („Immer erlauben“)</td><td>Nur wenn Sie die Funktion „Wunschkirchen in der Nähe“ aktivieren: Das Betriebssystem überwacht Bereiche (Geofences) um Kirchen auf Ihrer Wunschliste und benachrichtigt die App, wenn Sie einen solchen Bereich betreten. Der Abgleich erfolgt ausschließlich auf Ihrem Gerät.</td></tr>
+<tr><td>Benachrichtigungen</td><td>Lokale Hinweise, z. B. wenn sich eine Wunschkirche in der Nähe befindet. Es wird kein serverbasierter Push-Dienst verwendet.</td></tr>
+<tr><td>Kamera / Fotos</td><td>Aufnehmen oder Auswählen von Fotos zu Kirchen und Besuchen.</td></tr>
+<tr><td>Dateizugriff / Ordnerauswahl</td><td>Exportieren, Importieren und Speichern von Sicherungen in einem von Ihnen gewählten Ordner.</td></tr>
+<tr><td>Internet, Netzwerk- und Akkustatus</td><td>Laden von Karten- und Kirchendaten; Durchführung automatischer Sicherungen nur im WLAN bzw. während des Ladevorgangs.</td></tr>
+<tr><td>Start nach Geräteneustart</td><td>Wiederherstellung der Geofences und geplanten Sicherungen nach einem Neustart.</td></tr>
+</tbody></table></div>
+<p><strong>Ihr Standort wird von der App weder an den Anbieter noch an Dritte übermittelt und nicht als Verlauf gespeichert.</strong> Beim Laden von Karten- und Kirchendaten für den sichtbaren Kartenausschnitt (Abschnitt 4) ist für den jeweiligen Server jedoch erkennbar, welches Gebiet angefragt wird. Dies kann mittelbar Rückschlüsse auf Ihren Aufenthaltsort zulassen.</p>
+<p>Rechtsgrundlage für die Standortnutzung ist Ihre Einwilligung, die Sie über den Berechtigungsdialog des Betriebssystems erteilen (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft in den Systemeinstellungen widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.</p>
+
+<h2 id="de-4">4. Verbindungen zu Diensten Dritter (Karten, Kirchendaten, Ortssuche, Wikipedia)</h2>
+<p>Für die Kartenanzeige, die Kirchendaten, Wikipedia-Inhalte und die Ortssuche ruft die App Daten unmittelbar von externen Servern ab. Dabei wird technisch bedingt Ihre <strong>IP-Adresse</strong> an den jeweiligen Server übermittelt, zusammen mit üblichen technischen Angaben (Zeitpunkt, angefragte Daten, App-Kennung/User-Agent). Der User-Agent lautet „Pilgrimio/[Version] (dev.maddhi.pilgrimio; pilgrimio@maddhi.dev)“ und enthält nur den App-Namen, die Version und die Kontaktadresse des Anbieters, keine Angaben über Sie oder Ihr Gerät. Die Betreiber können diese Daten in eigenen Protokolldateien speichern; hierauf hat der Anbieter keinen Einfluss. Angaben zur Speicherdauer entnehmen Sie den verlinkten Datenschutzerklärungen der jeweiligen Betreiber. Inhalte aus Ihrer lokalen Datenbank, Fotos oder Zugangsdaten werden <strong>nicht</strong> übermittelt.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt darin, Ihnen die von Ihnen aufgerufenen Karten, Kirchendaten, Wikipedia-Inhalte und die Ortssuche bereitzustellen, ohne eigene Server zu betreiben. Die Übermittlung beschränkt sich auf die technisch nötigen Angaben (IP-Adresse, App-Kennung, Kartenausschnitt, Suchbegriff bzw. angefragter Artikel); Ihre in der App gespeicherten Inhalte werden nicht übermittelt. Ihre Interessen überwiegen daher nicht. Sie können dieser Verarbeitung widersprechen (Abschnitt 14).</p>
+
+<h3 id="de-4-1">4.1 Kartenkacheln – OpenFreeMap</h3>
+<p>Die Hintergrundkarte wird von <strong>OpenFreeMap</strong> (<a href="https://openfreemap.org">openfreemap.org</a>) geladen. Übermittelt werden die IP-Adresse, die App-Kennung (User-Agent) und der angefragte Kartenausschnitt. Die Kartendaten stammen von OpenStreetMap und OpenMapTiles. Betreiber ist:</p>
+<address>Hyperknot Software Kft.<br>Petőfi Sándor utca 48.<br>2724 Újlengyel<br>Ungarn</address>
+<p>Datenschutzerklärung: <a href="https://openfreemap.org/privacy/">openfreemap.org/privacy</a></p>
+
+<h3 id="de-4-2">4.2 Kirchendaten – GitHub Pages</h3>
+<p>Aufbereitete Kirchendaten (aus OpenStreetMap) werden als Datenpakete über <strong>GitHub Pages</strong> (lordmaddhi.github.io) geladen. Anbieter ist:</p>
+<address>GitHub, Inc.<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107<br>USA</address>
+<p>Übermittelt werden die IP-Adresse, die App-Kennung (User-Agent) und der angefragte Kartenbereich. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung in die USA erfolgt auf Grundlage des Angemessenheitsbeschlusses der EU-Kommission (Art. 45 DSGVO). Datenschutzerklärung: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com</a></p>
+
+<h3 id="de-4-3">4.3 Kirchendaten – Overpass API (OpenStreetMap)</h3>
+<p>Ergänzende bzw. aktuelle Kirchendaten können über die <strong>Overpass API</strong> abgerufen werden. Dies geschieht nur, wenn für einen Kartenbereich keine Datenpakete (Abschnitt 4.2) verfügbar sind. Dabei sendet die App die Koordinaten des sichtbaren Kartenbereichs an den öffentlichen Server overpass.private.coffee.</p>
+<p>Übermittelt werden Ihre IP-Adresse, die App-Kennung (User-Agent) und die Koordinaten des Kartenausschnitts. Betreiber ist:</p>
+<address>Private.coffee – Verein zur Förderung von Privatsphäre und digitaler Souveränität<br>Brandhofgasse 7/1<br>8010 Graz<br>Österreich</address>
+<p>Die Server von Private.coffee stehen innerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums. Datenschutzerklärung: <a href="https://overpass.private.coffee/">overpass.private.coffee</a> (Abschnitt „Privacy Policy“). Private.coffee speichert nach eigenen Angaben nur gekürzte IP-Adressen und löscht die Protokolle nach höchstens 48 Stunden.</p>
+
+<h3 id="de-4-4">4.4 Ortssuche – Nominatim und Photon</h3>
+<p>Wenn Sie nach einem Ort, einer Stadt oder einer Adresse suchen, werden Ihr <strong>Suchbegriff</strong>, Ihre IP-Adresse und die App-Kennung (User-Agent) übermittelt an:</p>
+<address><strong>Nominatim</strong> der OpenStreetMap Foundation<br>St John’s Innovation Centre, Cowley Road<br>Cambridge, CB4 0WS<br>Vereinigtes Königreich</address>
+<p>Für das Vereinigte Königreich besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Datenschutzerklärung: <a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org</a></p>
+<address><strong>Photon</strong> der komoot GmbH<br>Friedrich-Engels-Str. 24<br>14473 Potsdam<br>Deutschland</address>
+<p>Datenschutzerklärung: <a href="https://www.komoot.com/de-de/privacy">komoot.com</a></p>
+<p>Bitte geben Sie in die Suche keine Angaben ein, deren Übermittlung Sie nicht wünschen.</p>
+
+<h3 id="de-4-5">4.5 Artikel und Bilder – Wikipedia, Wikidata, Wikimedia Commons</h3>
+<p>Wenn Sie die Detailansicht einer Kirche, deren Bildergalerie oder den Jahresrückblick öffnen und für die Kirche ein Wikipedia- bzw. Wikidata-Eintrag hinterlegt ist, lädt die App Artikelzusammenfassungen und Bilder von <strong>Wikipedia</strong> ([Sprache].wikipedia.org), <strong>Wikidata</strong> (www.wikidata.org) und <strong>Wikimedia Commons</strong> (commons.wikimedia.org). Übermittelt werden Ihre IP-Adresse, die App-Kennung (User-Agent) und der angefragte Artikel bzw. das Bild. Daraus kann der Betreiber erkennen, welche Kirche Sie ansehen. Betreiber ist:</p>
+<p>Wikimedia Foundation, Inc.<br>
+1 Montgomery Street, Suite 1600<br>
+San Francisco, CA 94104<br>
+USA</p>
+<p>Die Wikimedia Foundation ist nicht unter dem EU-US Data Privacy Framework zertifiziert; für die USA besteht insoweit kein Angemessenheitsbeschluss. Die Übermittlung erfolgt, weil Sie die Inhalte selbst aufrufen und sie dafür erforderlich ist (Art. 49 Abs. 1 lit. b DSGVO). Bitte beachten Sie: Mangels Angemessenheitsbeschluss besteht das Risiko, dass US-Behörden auf diese Daten zugreifen, ohne dass Ihnen wirksame Rechtsbehelfe zur Verfügung stehen. Datenschutzerklärung: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">https://foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></p>
+
+<h3 id="de-4-6">4.6 Externe Links</h3>
+<p>Die App enthält Links, z. B. zu Wikipedia, OpenStreetMap, Websites von Kirchen oder Lizenztexten. Erst wenn Sie einen Link antippen, wird dieser in Ihrem Browser, einem Browserfenster innerhalb der App (Chrome Custom Tabs bzw. Safari View Controller) oder einer anderen App geöffnet. Dabei erhält der aufgerufene Anbieter Ihre IP-Adresse; die App selbst erhält keine Daten aus dieser Sitzung. Für die dortige Datenverarbeitung ist der jeweilige Anbieter verantwortlich.</p>
+
+<h2 id="de-5">5. Sicherung (Backup) und Wiederherstellung</h2>
+<p>Die Sicherungsfunktion ist <strong>optional</strong> und wird nur genutzt, wenn Sie sie selbst einrichten. Eine Sicherung enthält Ihre App-Daten (Datenbank und Fotos) als ZIP-Archiv. Sie wird <strong>unmittelbar von Ihrem Gerät</strong> an das von Ihnen gewählte Ziel übertragen, niemals über einen Server des Anbieters. Der Anbieter hat keinen Zugriff auf Ihre Sicherungen.</p>
+<p>Mögliche Ziele:</p>
+<ul>
+<li><strong>Lokaler Ordner / Datei-Export:</strong> Speicherung in einem Ordner auf Ihrem Gerät oder über das Teilen-Menü.</li>
+<li><strong>Ordner eines Cloud-Anbieters über die Ordnerauswahl des Systems</strong> (Android Storage Access Framework), z. B. Google Drive, Microsoft OneDrive, Dropbox oder Nextcloud. Die App schreibt nur in den von Ihnen ausgewählten Ordner. Die Übertragung in die Cloud übernimmt die App des jeweiligen Anbieters auf Ihrem Gerät.</li>
+<li><strong>iCloud Drive (iOS):</strong> Speicherung im iCloud-Ordner der App, sofern iCloud Drive auf Ihrem Gerät aktiviert ist. Die Übertragung erfolgt durch Apple.</li>
+<li><strong>WebDAV-Server:</strong> Die App verbindet sich direkt mit dem von Ihnen angegebenen Server (z. B. Nextcloud oder NAS) und überträgt die Sicherung dorthin. Zur Anmeldung werden Benutzername und Passwort an diesen Server gesendet (HTTP-Basic-Authentifizierung). Es wird dringend empfohlen, ausschließlich verschlüsselte Verbindungen (https://) zu verwenden. Die Zugangsdaten werden verschlüsselt im Android Keystore bzw. in der iOS Keychain gespeichert (siehe Abschnitt 2).</li>
+</ul>
+<p>Bei Cloud-Anbietern und WebDAV-Servern sind Sie selbst Kunde bzw. Betreiber. Für die dortige Speicherung gelten die Bedingungen und Datenschutzerklärungen des jeweiligen Anbieters (z. B. Google, Microsoft, Dropbox, Apple), die ihren Sitz teilweise in den USA haben.</p>
+<p>Automatische Sicherungen laufen auf Wunsch im Hintergrund und nur dann, wenn Ihr Gerät mit einem WLAN verbunden ist bzw. geladen wird. Hierzu prüft die App lokal den Netzwerk- und Akkustatus; diese Informationen werden nicht übermittelt.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (von Ihnen gewünschte Funktion). Die Speicherdauer bestimmen Sie selbst; ältere automatische Sicherungen werden entsprechend Ihren Einstellungen von der App gelöscht.</p>
+<p><strong>Systemsicherung des Betriebssystems:</strong> Android sichert die App-Datenbank und die Einstellungen automatisch in Ihrem Google-Konto (Android-Sicherung), sofern Sie diese Funktion in den Systemeinstellungen aktiviert haben. Fotos und WebDAV-Zugangsdaten sind davon ausgenommen. Unter iOS kann die App in die iCloud-Gerätesicherung einbezogen werden. Diese Sicherungen führt das Betriebssystem in Ihrem Auftrag und in Ihrem Konto bei Google bzw. Apple durch; der Anbieter hat darauf keinen Zugriff. Sie können sie in den Systemeinstellungen abschalten.</p>
+
+<p><strong>Wichtig:</strong> Da der Anbieter keine Kopie Ihrer Daten besitzt, kann er verlorene Daten nicht wiederherstellen. Wenn Sie die App ohne vorherige Sicherung deinstallieren, die App-Daten löschen oder Ihr Gerät verlieren bzw. zurücksetzen, sind Ihre Inhalte unwiederbringlich verloren. Für regelmäßige Sicherungen sind Sie selbst verantwortlich.</p>
+
+<h2 id="de-6">6. Teilen und Export</h2>
+<p>Wenn Sie Inhalte teilen (z. B. eine Sicherung, ein PDF-Reisebuch, einen Jahresrückblick oder Fotos), öffnet sich das Teilen-Menü Ihres Betriebssystems. Welche Daten an wen übermittelt werden, bestimmen Sie durch die Auswahl der Ziel-App. Für die weitere Verarbeitung ist der Anbieter der jeweiligen Ziel-App verantwortlich.</p>
+<p>Beim Speichern von Fotos in der App werden Metadaten wie der Aufnahmeort (EXIF-Daten) entfernt; diese Angaben sind daher in geteilten Fotos und Sicherungen nicht enthalten.</p>
+
+<h2 id="de-7">7. In-App-Käufe</h2>
+<p>Die App bietet optionale kostenpflichtige Inhalte an („Premium“ als Einmalkauf sowie freiwillige Trinkgelder, die nichts freischalten). Die Zahlungsabwicklung erfolgt <strong>ausschließlich</strong> über den jeweiligen App-Store:</p>
+<address><strong>Google Play</strong> (Android)<br>Google Ireland Limited<br>Gordon House, Barrow Street<br>Dublin 4<br>Irland</address>
+<address><strong>Apple App Store</strong> (iOS)<br>Apple Distribution International Ltd.<br>Hollyhill Industrial Estate, Hollyhill<br>Cork<br>Irland</address>
+<p>Für den Kauf melden Sie sich mit Ihrem Google- bzw. Apple-Konto an. Zahlungsdaten (z. B. Kreditkartendaten), Name und E-Mail-Adresse werden <strong>ausschließlich von Google bzw. Apple</strong> verarbeitet, nicht vom Anbieter der App. Die App erhält vom Store lediglich die Information, welches Produkt erworben wurde und ob der Kauf gültig ist. Gespeichert wird auf Ihrem Gerät nur, ob Premium freigeschaltet ist; zu Trinkgeldern speichert die App nichts. Käufe von Premium können Sie über den Store wiederherstellen. Ein eigener Server zur Kaufprüfung wird nicht betrieben.</p>
+<p>Als Verkäufer erhält der Anbieter von Google bzw. Apple Verkaufs- und Abrechnungsberichte (z. B. Produkt, Preis, Land, Zeitpunkt, ggf. Bestellnummer). Diese Daten werden ausschließlich zur Abrechnung, Buchhaltung und Erfüllung steuerrechtlicher Pflichten verwendet und gemäß den gesetzlichen Aufbewahrungsfristen bis zu zehn Jahre gespeichert (§ 147 AO, § 257 HGB).</p>
+<p>Rechtsgrundlagen sind Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) und Art. 6 Abs. 1 lit. c DSGVO (gesetzliche Aufbewahrungspflichten).</p>
+<p>Ergänzend gelten die Datenschutzerklärungen von <a href="https://policies.google.com/privacy">Google</a> und <a href="https://www.apple.com/de/legal/privacy/">Apple</a>.</p>
+
+<h2 id="de-8">8. App-Stores (Download und Updates)</h2>
+<p>Für das Herunterladen und Aktualisieren der App nutzen Sie Google Play oder den Apple App Store. Dabei verarbeiten Google bzw. Apple in eigener Verantwortung Daten wie Kontoinformationen, Gerätekennungen, Zeitpunkt des Downloads und ggf. Zahlungsinformationen. Hierauf hat der Anbieter keinen Einfluss. Der Anbieter erhält von den Stores lediglich zusammengefasste Statistiken (z. B. Anzahl der Installationen je Land). Wenn Sie freiwillig Absturzberichte über das Betriebssystem teilen oder eine Bewertung abgeben, erhält der Anbieter die von Ihnen dort freigegebenen Informationen.</p>
+
+<h2 id="de-9">9. Technische Grundlage (Flutter und Open-Source-Bibliotheken)</h2>
+<p>Die App wurde mit dem Open-Source-Framework <strong>Flutter</strong> (Google) und weiteren Open-Source-Bibliotheken entwickelt (u. a. für Kartenanzeige, lokale Datenbank, Standort, Benachrichtigungen, verschlüsselte Speicherung und In-App-Käufe). Diese Bibliotheken werden vollständig auf Ihrem Gerät ausgeführt. Die App enthält <strong>kein</strong> Google Analytics, kein Firebase, kein Crashlytics, keine Werbe-SDKs und keine sonstigen Tracking- oder Telemetrie-Bibliotheken. Flutter selbst übermittelt aus der App keine Nutzungsdaten. Eine Übersicht der verwendeten Lizenzen finden Sie in der App unter „Über“.</p>
+
+<h2 id="de-10">10. Kontaktaufnahme per E-Mail</h2>
+<p>Wenn Sie per E-Mail Kontakt aufnehmen, werden Ihre E-Mail-Adresse, ggf. Ihr Name und der Inhalt Ihrer Nachricht verarbeitet, um Ihr Anliegen zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage einen Kauf oder Vertrag betrifft, und im Übrigen Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen; die Verarbeitung erfolgt nur, weil Sie selbst Kontakt aufnehmen, und beschränkt sich auf die von Ihnen mitgeteilten Angaben). Die Daten werden gelöscht, sobald Ihre Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+<h2 id="de-11">11. Kinder</h2>
+<p>Die App richtet sich nicht gezielt an Kinder unter 16 Jahren. Da keine Benutzerkonten geführt und keine Inhalte an den Anbieter übermittelt werden, erhält der Anbieter auch von Kindern keine personenbezogenen Daten. In-App-Käufe unterliegen den Jugendschutz- und Familienfunktionen von Google bzw. Apple.</p>
+
+<h2 id="de-12">12. Datensicherheit</h2>
+<p>Ihre Daten verbleiben auf Ihrem Gerät und sind durch die Sicherheitsmechanismen des Betriebssystems geschützt (App-Sandbox, Geräteverschlüsselung, Bildschirmsperre). Zugangsdaten werden im Android Keystore bzw. in der iOS Keychain verschlüsselt gespeichert. Verbindungen zu den in Abschnitt 4 genannten Diensten erfolgen verschlüsselt über HTTPS. Bitte beachten Sie: Sicherungsdateien sind ZIP-Archive und nicht zusätzlich verschlüsselt. Schützen Sie diese daher am Speicherort (Cloud, Server) angemessen.</p>
+
+<h2 id="de-13">13. Keine automatisierte Entscheidungsfindung</h2>
+<p>Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+
+<h2 id="de-14">14. Ihre Rechte</h2>
+<p>Ihnen stehen nach der DSGVO folgende Rechte zu:</p>
+<ul>
+<li><strong>Auskunft</strong> über die Sie betreffenden personenbezogenen Daten (Art. 15 DSGVO),</li>
+<li><strong>Berichtigung</strong> unrichtiger Daten (Art. 16 DSGVO),</li>
+<li><strong>Löschung</strong> (Art. 17 DSGVO),</li>
+<li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO),</li>
+<li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO); Ihre App-Daten können Sie jederzeit selbst über die Sicherungsfunktion exportieren,</li>
+<li><strong>Widerruf erteilter Einwilligungen</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO), z. B. durch Entzug der Standortberechtigung in den Systemeinstellungen,</li>
+<li><strong>Widerspruch</strong> (Art. 21 DSGVO), siehe den folgenden Absatz.</li>
+</ul>
+<p><strong>Widerspruchsrecht (Art. 21 DSGVO):</strong> Soweit Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeitet werden (Abschnitte 4 und 10), können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen. Eine E-Mail an <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a> genügt. Die Verbindungen zu Karten- und Suchdiensten können Sie zudem vermeiden, indem Sie die App ohne Internetverbindung nutzen.</p>
+<p>Da Ihre App-Inhalte ausschließlich auf Ihrem Gerät gespeichert sind, können Sie die meisten dieser Rechte unmittelbar selbst ausüben (Bearbeiten, Löschen und Exportieren in der App oder Deinstallation). Für Anfragen genügt eine E-Mail an <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a>.</p>
+<p><strong>Beschwerderecht bei einer Aufsichtsbehörde (Art. 77 DSGVO):</strong> Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, insbesondere in dem Mitgliedstaat Ihres gewöhnlichen Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes. Die für den Anbieter zuständige Aufsichtsbehörde ist:</p>
+<address>Der Hessische Beauftragte für Datenschutz und Informationsfreiheit<br>Postfach 3163<br>65021 Wiesbaden<br>Deutschland</address>
+<p>Website: <a href="https://datenschutz.hessen.de">datenschutz.hessen.de</a></p>
+
+<h2 id="de-15">15. Änderungen dieser Datenschutzerklärung</h2>
+<p>Diese Datenschutzerklärung wird angepasst, wenn sich die App oder die rechtlichen Anforderungen ändern. Die jeweils aktuelle Fassung finden Sie in der App sowie unter der in den App-Stores angegebenen Adresse. Maßgeblich ist die Fassung mit dem oben angegebenen Datum der letzten Aktualisierung.</p>
+
+<h2 id="de-16">16. Diese Website</h2>
+<p>Diese Website wird über <strong>GitHub Pages</strong> bereitgestellt (Anbieter siehe Abschnitt 4.2). Beim Aufruf verarbeitet GitHub technisch notwendige Zugriffsdaten: Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite sowie Angaben zu Browser und Betriebssystem (User-Agent). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung der Website. Die Übermittlung in die USA erfolgt auf Grundlage des Angemessenheitsbeschlusses zum EU-US Data Privacy Framework (Art. 45 DSGVO). Wie lange GitHub diese Daten speichert, legt GitHub fest; näheres steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+<p>Die Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Dienste. Schriften und Bilder werden von derselben Adresse geladen wie die Website. Links zu anderen Anbietern öffnen deren Seiten erst, wenn Sie sie anklicken.</p>
+<p><strong>Trinkgeld über Ko-fi:</strong> Die Website enthält einen Link zu <strong>Ko-fi</strong> (Ko-fi Labs Limited, Suite 501, The Nexus Building, Broadway, Letchworth Garden City, SG6 9BL, Vereinigtes Königreich), über den Sie Pilgrimio freiwillig ein Trinkgeld geben können. Es handelt sich um einen einfachen Link; beim Aufruf dieser Website wird nichts von Ko-fi geladen. Erst wenn Sie den Link anklicken, öffnet sich die Seite von Ko-fi, und es gilt die <a href="https://more.ko-fi.com/privacy">Datenschutzerklärung von Ko-fi</a>. Geben Sie ein Trinkgeld, wickeln Ko-fi und der von Ihnen gewählte Zahlungsdienst (z. B. PayPal oder Stripe) die Zahlung ab. Der Anbieter erhält dabei von Ko-fi und vom Zahlungsdienst die zur Zahlung gehörenden Angaben (z. B. Betrag, Name bzw. Anzeigename, E-Mail-Adresse, gegebenenfalls Ihre Nachricht), verwendet sie nur zur Abrechnung und zur Erfüllung steuerrechtlicher Pflichten (Art. 6 Abs. 1 lit. b und c DSGVO) und speichert sie gemäß den gesetzlichen Aufbewahrungsfristen bis zu zehn Jahre (§ 147 AO, § 257 HGB). Für Großbritannien besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
+<p>Die Domain dieser Website ist bei der Hostinger International Ltd., 61 Lordou Vironos Street, 6023 Larnaca, Zypern, registriert. Hostinger stellt lediglich die Namensauflösung (DNS) bereit; die Inhalte der Website werden nicht über Hostinger ausgeliefert.</p>
+</article>
+
+<!-- ===================== ENGLISH ===================== -->
+<article lang="en" data-lang="en" hidden>
+<h1>Privacy Policy for the “Pilgrimio” App</h1>
+<p class="meta">Created: 5 November 2026<br>Last updated: 20 November 2026</p>
+<nav class="toc" aria-label="Contents"><p class="toc-title">Contents</p><ol>
+<li><a href="#en-1">Controller</a></li>
+<li><a href="#en-2">Principle: storage on your device only</a></li>
+<li><a href="#en-3">App permissions</a></li>
+<li><a href="#en-4">Connections to third-party services (maps, church data, place search, Wikipedia)</a><ol class="sub">
+<li><a href="#en-4-1">4.1 Map tiles – OpenFreeMap</a></li>
+<li><a href="#en-4-2">4.2 Church data – GitHub Pages</a></li>
+<li><a href="#en-4-3">4.3 Church data – Overpass API (OpenStreetMap)</a></li>
+<li><a href="#en-4-4">4.4 Place search – Nominatim and Photon</a></li>
+<li><a href="#en-4-5">4.5 Articles and images – Wikipedia, Wikidata, Wikimedia Commons</a></li>
+<li><a href="#en-4-6">4.6 External links</a></li>
+</ol></li>
+<li><a href="#en-5">Backup and restore</a></li>
+<li><a href="#en-6">Sharing and export</a></li>
+<li><a href="#en-7">In-app purchases</a></li>
+<li><a href="#en-8">App stores (download and updates)</a></li>
+<li><a href="#en-9">Technical basis (Flutter and open-source libraries)</a></li>
+<li><a href="#en-10">Contact by email</a></li>
+<li><a href="#en-11">Children</a></li>
+<li><a href="#en-12">Data security</a></li>
+<li><a href="#en-13">No automated decision-making</a></li>
+<li><a href="#en-14">Your rights</a></li>
+<li><a href="#en-15">Changes to this privacy policy</a></li>
+<li><a href="#en-16">This website</a></li>
+</ol></nav>
+
+<p>This privacy policy explains which personal data is processed when you use the mobile app “Pilgrimio” (Android and iOS, the “App”) and when you visit this website (section 16), for what purposes, on which legal basis, and what rights you have (Articles 13 and 14 of the General Data Protection Regulation, GDPR). The German version is legally binding; this English version is provided for your convenience.</p>
+
+<p class="summary"><strong>In short:</strong> Pilgrimio has no user account, no server of its own, no advertising, no tracking and no analytics or crash-reporting services. Everything you record in the App (churches, visits, photos, notes, ratings, lists) is stored only locally on your device. Data leaves your device only when the App loads map and church data from the internet, when you open Wikipedia content for a church, when you search for places, when your operating system's backup is active, when you set up a backup to a cloud storage or WebDAV server yourself, when you share content, or when you make an in-app purchase.</p>
+
+<h2 id="en-1">1. Controller</h2>
+<p>The controller within the meaning of Art. 4(7) GDPR is:</p>
+<address>maddhi.media – Matthias Peter Nowak<br>c/o Impressumservice Dein-Impressum<br>Stettiner Str. 41<br>35410 Hungen<br>Germany</address>
+<p>Email: <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a></p>
+<p>No data protection officer has been appointed, as there is no legal obligation to do so (Art. 37 GDPR, § 38 BDSG). If you have any questions about data protection, please contact the email address above.</p>
+
+<h2 id="en-2">2. Principle: storage on your device only</h2>
+<p>The App stores everything you create in a local database and in the protected app storage on your device. This includes in particular:</p>
+<ul>
+<li>churches you add or save, visits (including date, month or year), ratings, notes, tags, collections and wish lists,</li>
+<li>photos you take with the camera or select from your gallery (they are compressed and stored as a copy in the app storage),</li>
+<li>app settings, achievements and statistics,</li>
+<li>a cache for map and church data.</li>
+</ul>
+<p>The provider has <strong>no access</strong> to this data; it is not transmitted to the provider. If you uninstall the App or clear its data in the system settings, this data is removed from your device. You therefore decide how long it is stored.</p>
+<p><strong>Credentials</strong> for a WebDAV server (server address, username, password) are not stored in the general database but encrypted in the operating system’s secure key store (Android Keystore or iOS Keychain). They are used solely to connect to the server you specified and are never transmitted to the provider or any other third party.</p>
+<p>Storing information on your device and accessing it is strictly necessary for the functions you explicitly request (§ 25(2) no. 2 TDDDG). This data remains on your device under your sole control; the provider does not collect, store or otherwise process it.</p>
+<p>You are under no statutory or contractual obligation to provide personal data. Without an internet connection, maps, church data and place search cannot be loaded; without location access, location-based features are unavailable. All other functions remain usable.</p>
+
+<h2 id="en-3">3. App permissions</h2>
+<p>The App only requests permissions that a specific function needs. You can revoke any permission at any time in your device’s system settings; the rest of the App remains usable.</p>
+<div class="table"><table>
+<thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Location (while using the App)</td><td>Showing your position on the map, showing churches near you, suggesting visits.</td></tr>
+<tr><td>Background location (“Allow all the time”)</td><td>Only if you turn on “Wish-list churches nearby”: the operating system monitors areas (geofences) around churches on your wish list and notifies the App when you enter one. Matching takes place exclusively on your device.</td></tr>
+<tr><td>Notifications</td><td>Local alerts, e.g. when a wish-list church is nearby. No server-based push service is used.</td></tr>
+<tr><td>Camera / photos</td><td>Taking or selecting photos of churches and visits.</td></tr>
+<tr><td>File access / folder picker</td><td>Exporting, importing and saving backups in a folder you choose.</td></tr>
+<tr><td>Internet, network and battery status</td><td>Loading map and church data; running automatic backups only on Wi-Fi or while charging.</td></tr>
+<tr><td>Start after device reboot</td><td>Restoring geofences and scheduled backups after a restart.</td></tr>
+</tbody></table></div>
+<p><strong>The App does not transmit your location to the provider or to third parties and does not store a location history.</strong> However, when map and church data is loaded for the visible map area (section 4), the respective server can see which area is requested. This may indirectly allow conclusions about where you are.</p>
+<p>The legal basis for using your location is your consent, given through the operating system’s permission dialog (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw your consent at any time with effect for the future in the system settings. This does not affect the lawfulness of processing carried out before the withdrawal.</p>
+
+<h2 id="en-4">4. Connections to third-party services (maps, church data, place search, Wikipedia)</h2>
+<p>For the map, church data, Wikipedia content and place search, the App retrieves data directly from external servers. For technical reasons, your <strong>IP address</strong> is transmitted to the respective server, together with common technical information (time, requested data, app identifier/user agent). The user agent is “Pilgrimio/[version] (dev.maddhi.pilgrimio; pilgrimio@maddhi.dev)” and contains only the app name, version and the provider’s contact address, no information about you or your device. The operators may store this data in their own log files; the provider has no influence on this. For retention periods, please refer to the linked privacy policies of the respective operators. Content from your local database, photos or credentials are <strong>not</strong> transmitted.</p>
+<p>The legal basis is Art. 6(1)(f) GDPR. The legitimate interest lies in providing you with the maps, church data, Wikipedia content and place search you request without operating our own servers. Only technically necessary data is transmitted (IP address, app identifier, map area, search term or requested article); content stored in the App is not transmitted. Your interests therefore do not override. You can object to this processing (section 14).</p>
+
+<h3 id="en-4-1">4.1 Map tiles – OpenFreeMap</h3>
+<p>The base map is loaded from <strong>OpenFreeMap</strong> (<a href="https://openfreemap.org">openfreemap.org</a>). The IP address, the app identifier (user agent) and the requested map area are transmitted. The map data comes from OpenStreetMap and OpenMapTiles. The operator is:</p>
+<address>Hyperknot Software Kft.<br>Petőfi Sándor utca 48.<br>2724 Újlengyel<br>Hungary</address>
+<p>Privacy policy: <a href="https://openfreemap.org/privacy/">openfreemap.org/privacy</a></p>
+
+<h3 id="en-4-2">4.2 Church data – GitHub Pages</h3>
+<p>Prepared church data (from OpenStreetMap) is loaded as data packages via <strong>GitHub Pages</strong> (lordmaddhi.github.io). The provider is:</p>
+<address>GitHub, Inc.<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107<br>USA</address>
+<p>The IP address, the app identifier (user agent) and the requested map area are transmitted. GitHub is certified under the EU-US Data Privacy Framework; the transfer to the USA is based on the European Commission’s adequacy decision (Art. 45 GDPR). Privacy statement: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com</a></p>
+
+<h3 id="en-4-3">4.3 Church data – Overpass API (OpenStreetMap)</h3>
+<p>Additional or more recent church data may be retrieved via the <strong>Overpass API</strong>. This only happens when no data packages (section 4.2) are available for a map area. The App then sends the coordinates of the visible map area to the public server overpass.private.coffee.</p>
+<p>Your IP address, the app identifier (user agent) and the coordinates of the map area are transmitted. The operator is:</p>
+<address>Private.coffee – Verein zur Förderung von Privatsphäre und digitaler Souveränität<br>Brandhofgasse 7/1<br>8010 Graz<br>Austria</address>
+<p>Private.coffee’s servers are located within the European Union / European Economic Area. Privacy policy: <a href="https://overpass.private.coffee/">overpass.private.coffee</a> (section “Privacy Policy”). According to its own statements, Private.coffee stores only truncated IP addresses and deletes logs after 48 hours at the latest.</p>
+
+<h3 id="en-4-4">4.4 Place search – Nominatim and Photon</h3>
+<p>When you search for a place, city or address, your <strong>search term</strong>, IP address and app identifier (user agent) are transmitted to:</p>
+<address><strong>Nominatim</strong> of the OpenStreetMap Foundation<br>St John’s Innovation Centre, Cowley Road<br>Cambridge, CB4 0WS<br>United Kingdom</address>
+<p>An adequacy decision of the European Commission exists for the United Kingdom (Art. 45 GDPR). Privacy policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org</a></p>
+<address><strong>Photon</strong> of komoot GmbH<br>Friedrich-Engels-Str. 24<br>14473 Potsdam<br>Germany</address>
+<p>Privacy policy: <a href="https://www.komoot.com/privacy">komoot.com</a></p>
+<p>Please do not enter anything in the search that you do not want to be transmitted.</p>
+
+<h3 id="en-4-5">4.5 Articles and images – Wikipedia, Wikidata, Wikimedia Commons</h3>
+<p>When you open a church's detail view, its photo gallery or the year in review and the church has a Wikipedia or Wikidata entry, the App loads article summaries and images from <strong>Wikipedia</strong> ([language].wikipedia.org), <strong>Wikidata</strong> (www.wikidata.org) and <strong>Wikimedia Commons</strong> (commons.wikimedia.org). Your IP address, the app identifier (user agent) and the requested article or image are transmitted. From this, the operator can see which church you are viewing. The operator is:</p>
+<p>Wikimedia Foundation, Inc.<br>
+1 Montgomery Street, Suite 1600<br>
+San Francisco, CA 94104<br>
+USA</p>
+<p>The Wikimedia Foundation is not certified under the EU-US Data Privacy Framework; there is no adequacy decision covering this transfer to the USA. The transfer takes place because you request the content yourself and it is necessary for this (Art. 49(1)(b) GDPR). Please note: in the absence of an adequacy decision, there is a risk that US authorities may access this data without you having effective legal remedies. Privacy policy: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">https://foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></p>
+
+<h3 id="en-4-6">4.6 External links</h3>
+<p>The App contains links, e.g. to Wikipedia, OpenStreetMap, church websites or license texts. A link is opened in your browser, in a browser window within the App (Chrome Custom Tabs or Safari View Controller) or in another app only when you tap it. The provider you open receives your IP address; the App itself receives no data from that session. The respective provider is responsible for any processing there.</p>
+
+<h2 id="en-5">5. Backup and restore</h2>
+<p>The backup function is <strong>optional</strong> and is only used if you set it up yourself. A backup contains your app data (database and photos) as a ZIP archive. It is transferred <strong>directly from your device</strong> to the destination you choose, never via a server of the provider. The provider has no access to your backups.</p>
+<p>Possible destinations:</p>
+<ul>
+<li><strong>Local folder / file export:</strong> saved to a folder on your device or via the share menu.</li>
+<li><strong>A cloud provider’s folder via the system folder picker</strong> (Android Storage Access Framework), e.g. Google Drive, Microsoft OneDrive, Dropbox or Nextcloud. The App only writes to the folder you select. The upload to the cloud is handled by the provider’s own app on your device.</li>
+<li><strong>iCloud Drive (iOS):</strong> saved in the App’s iCloud folder if iCloud Drive is enabled on your device. The transfer is carried out by Apple.</li>
+<li><strong>WebDAV server:</strong> the App connects directly to the server you specify (e.g. Nextcloud or a NAS) and uploads the backup there. To sign in, your username and password are sent to that server (HTTP Basic authentication). We strongly recommend using encrypted connections (https://) only. The credentials are stored encrypted in the Android Keystore or iOS Keychain (see section 2).</li>
+</ul>
+<p>With cloud providers and WebDAV servers, you are the customer or operator yourself. Storage there is governed by the terms and privacy policies of the respective provider (e.g. Google, Microsoft, Dropbox, Apple), some of which are based in the USA.</p>
+<p>If enabled, automatic backups run in the background and only while your device is on Wi-Fi or charging. The App checks network and battery status locally for this; this information is not transmitted.</p>
+<p>The legal basis is Art. 6(1)(b) GDPR (a function you requested). You decide how long backups are kept; older automatic backups are deleted by the App according to your settings.</p>
+<p><strong>Operating system backup:</strong> Android automatically backs up the App database and settings to your Google account (Android Backup) if you have enabled this in the system settings. Photos and WebDAV credentials are excluded. On iOS, the App may be included in the iCloud device backup. These backups are performed by the operating system on your behalf and in your account with Google or Apple; the provider has no access to them. You can turn them off in the system settings.</p>
+
+<p><strong>Important:</strong> since the provider has no copy of your data, it cannot restore lost data. If you uninstall the App or clear its data without a prior backup, or lose or reset your device, your content is irretrievably lost. You are responsible for making regular backups yourself.</p>
+
+<h2 id="en-6">6. Sharing and export</h2>
+<p>When you share content (e.g. a backup, a PDF travel book, a year in review or photos), your operating system’s share menu opens. You decide which data goes to whom by choosing the target app. The provider of that target app is responsible for any further processing.</p>
+<p>When photos are saved in the App, metadata such as the capture location (EXIF data) is removed, so it is not included in shared photos or backups.</p>
+
+<h2 id="en-7">7. In-app purchases</h2>
+<p>The App offers optional paid content (“Premium” as a one-time purchase, and voluntary tips that unlock nothing). Payments are processed <strong>exclusively</strong> by the respective app store:</p>
+<address><strong>Google Play</strong> (Android)<br>Google Ireland Limited<br>Gordon House, Barrow Street<br>Dublin 4<br>Ireland</address>
+<address><strong>Apple App Store</strong> (iOS)<br>Apple Distribution International Ltd.<br>Hollyhill Industrial Estate, Hollyhill<br>Cork<br>Ireland</address>
+<p>To make a purchase, you sign in with your Google or Apple account. Payment data (e.g. credit card details), name and email address are processed <strong>only by Google or Apple</strong>, not by the App’s provider. The App only receives from the store which product was purchased and whether the purchase is valid. The only thing stored on your device is whether Premium is unlocked; the App stores nothing about tips. You can restore a Premium purchase via the store. No server of our own is used to verify purchases.</p>
+<p>As the seller, the provider receives sales and billing reports from Google or Apple (e.g. product, price, country, time, possibly order number). This data is used solely for billing, accounting and tax compliance and is kept for up to ten years in accordance with statutory retention periods (§ 147 AO, § 257 HGB).</p>
+<p>The legal bases are Art. 6(1)(b) GDPR (performance of a contract) and Art. 6(1)(c) GDPR (statutory retention obligations).</p>
+<p>The privacy policies of <a href="https://policies.google.com/privacy">Google</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a> also apply.</p>
+
+<h2 id="en-8">8. App stores (download and updates)</h2>
+<p>You download and update the App via Google Play or the Apple App Store. Google or Apple process data such as account information, device identifiers, download time and possibly payment information under their own responsibility. The provider has no influence on this. The provider only receives aggregated statistics from the stores (e.g. number of installs per country). If you voluntarily share crash reports through the operating system or leave a review, the provider receives the information you released there.</p>
+
+<h2 id="en-9">9. Technical basis (Flutter and open-source libraries)</h2>
+<p>The App is built with the open-source framework <strong>Flutter</strong> (Google) and other open-source libraries (including for map display, local database, location, notifications, encrypted storage and in-app purchases). These libraries run entirely on your device. The App contains <strong>no</strong> Google Analytics, no Firebase, no Crashlytics, no advertising SDKs and no other tracking or telemetry libraries. Flutter itself does not transmit any usage data from the App. An overview of the licenses used can be found in the App under “About”.</p>
+
+<h2 id="en-10">10. Contact by email</h2>
+<p>If you contact us by email, your email address, your name (if provided) and the content of your message are processed in order to handle your request. The legal basis is Art. 6(1)(b) GDPR where your request concerns a purchase or contract, and otherwise Art. 6(1)(f) GDPR (legitimate interest in answering enquiries; the processing only takes place because you contact us yourself and is limited to the information you provide). The data is deleted once your request has been fully dealt with, unless statutory retention obligations apply.</p>
+
+<h2 id="en-11">11. Children</h2>
+<p>The App is not specifically aimed at children under 16. Since no user accounts are kept and no content is transmitted to the provider, the provider does not receive personal data from children either. In-app purchases are subject to the parental and family controls of Google or Apple.</p>
+
+<h2 id="en-12">12. Data security</h2>
+<p>Your data stays on your device and is protected by the operating system’s security mechanisms (app sandbox, device encryption, screen lock). Credentials are stored encrypted in the Android Keystore or iOS Keychain. Connections to the services listed in section 4 are encrypted via HTTPS. Please note: backup files are ZIP archives and are not additionally encrypted, so protect them appropriately where you store them (cloud, server).</p>
+
+<h2 id="en-13">13. No automated decision-making</h2>
+<p>No automated decision-making, including profiling within the meaning of Art. 22 GDPR, takes place.</p>
+
+<h2 id="en-14">14. Your rights</h2>
+<p>Under the GDPR you have the following rights:</p>
+<ul>
+<li><strong>Access</strong> to personal data concerning you (Art. 15 GDPR),</li>
+<li><strong>Rectification</strong> of inaccurate data (Art. 16 GDPR),</li>
+<li><strong>Erasure</strong> (Art. 17 GDPR),</li>
+<li><strong>Restriction of processing</strong> (Art. 18 GDPR),</li>
+<li><strong>Data portability</strong> (Art. 20 GDPR); you can export your app data yourself at any time using the backup function,</li>
+<li><strong>Withdrawal of consent</strong> with effect for the future (Art. 7(3) GDPR), e.g. by revoking the location permission in the system settings,</li>
+<li><strong>Objection</strong> (Art. 21 GDPR), see the following paragraph.</li>
+</ul>
+<p><strong>Right to object (Art. 21 GDPR):</strong> where data is processed on the basis of Art. 6(1)(f) GDPR (sections 4 and 10), you may object at any time on grounds relating to your particular situation. An email to <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a> is sufficient. You can also avoid connections to map and search services by using the App without an internet connection.</p>
+<p>Since your app content is stored only on your device, you can exercise most of these rights directly yourself (editing, deleting and exporting in the App, or uninstalling it). For any request, an email to <a href="mailto:maddhi.media@maddhi.dev">maddhi.media@maddhi.dev</a> is sufficient.</p>
+<p><strong>Right to lodge a complaint with a supervisory authority (Art. 77 GDPR):</strong> you have the right to lodge a complaint with a data protection supervisory authority, in particular in the member state of your habitual residence, place of work or place of the alleged infringement. The supervisory authority responsible for the provider is:</p>
+<address>Der Hessische Beauftragte für Datenschutz und Informationsfreiheit<br>(Hessian Commissioner for Data Protection and Freedom of Information)<br>Postfach 3163<br>65021 Wiesbaden<br>Germany</address>
+<p>Website: <a href="https://datenschutz.hessen.de">datenschutz.hessen.de</a></p>
+
+<h2 id="en-15">15. Changes to this privacy policy</h2>
+<p>This privacy policy will be updated when the App or legal requirements change. The current version is always available in the App and at the address given in the app stores. The version with the “last updated” date shown above applies.</p>
+
+<h2 id="en-16">16. This website</h2>
+<p>This website is provided via <strong>GitHub Pages</strong> (for the provider, see section 4.2). When you open it, GitHub processes technically necessary access data: your IP address, date and time, the page requested and details of your browser and operating system (user agent). The legal basis is Art. 6(1)(f) GDPR; our legitimate interest is the secure and reliable provision of the website. Transfer to the USA is based on the adequacy decision for the EU-US Data Privacy Framework (Art. 45 GDPR). GitHub determines how long it keeps this data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+<p>The website sets no cookies and uses no analytics or tracking services. Fonts and images are loaded from the same address as the website. Links to other providers open their pages only when you click them.</p>
+<p><strong>Tips via Ko-fi:</strong> The website contains a link to <strong>Ko-fi</strong> (Ko-fi Labs Limited, Suite 501, The Nexus Building, Broadway, Letchworth Garden City, SG6 9BL, United Kingdom), through which you can leave Pilgrimio a voluntary tip. It is a plain link; nothing is loaded from Ko-fi when you open this website. Only when you click the link does Ko-fi’s page open, and <a href="https://more.ko-fi.com/privacy">Ko-fi’s privacy policy</a> applies. If you leave a tip, Ko-fi and the payment service you choose (e.g. PayPal or Stripe) process the payment. The provider receives the payment details from Ko-fi and from the payment service (e.g. amount, name or display name, email address, possibly your message), uses them only for billing and tax compliance (Art. 6(1)(b) and (c) GDPR) and keeps them for up to ten years in line with statutory retention periods (Section 147 AO, Section 257 HGB). The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR).</p>
+<p>The domain of this website is registered with Hostinger International Ltd., 61 Lordou Vironos Street, 6023 Larnaca, Cyprus. Hostinger only provides name resolution (DNS); the website’s content is not delivered via Hostinger.</p>
+</article>
+</main>
+<footer>
+  <div class="foot-in">
+    <nav class="foot-links" aria-label="Rechtliches / Legal">
+      <a href="./">Pilgrimio</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.switch button');
+    function show(lang) {
+      document.querySelectorAll('article[data-lang]').forEach(function (a) {
+        a.hidden = a.getAttribute('data-lang') !== lang;
+      });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+      });
+      document.documentElement.lang = lang;
+      document.title = lang === 'de' ? 'Pilgrimio – Datenschutzerklärung' : 'Pilgrimio – Privacy Policy';
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var lang = b.getAttribute('data-set');
+        show(lang);
+        try { history.replaceState(null, '', '#' + lang); } catch (e) {}
+      });
+    });
+    // Order: #de/#en in the URL, then ?lang=, then browser language (German → de, else en).
+    var hash = location.hash.replace('#', '').split('-')[0];
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = (navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+    show(hash === 'de' || hash === 'en' ? hash : (q === 'de' || q === 'en' ? q : nav));
+  })();
+</script>
+</body>
+</html>
