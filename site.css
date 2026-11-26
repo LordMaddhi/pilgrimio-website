@@ -60,6 +60,7 @@ html { scrollbar-color: var(--wine) var(--cream); }
 .hero-art { position: relative; align-self: end; height: min(84svh, 800px); min-height: 520px; }
 .arch { position: absolute; inset: 0 0 -2px; margin: auto; height: 100%; width: auto; max-width: 100%; fill: none; stroke: var(--gold); stroke-width: 2.5; }
 .arch path + path { stroke-width: 1; }
+.arch .floor { display: none; }
 .hero-art .phone { position: absolute; left: 50%; top: 21%; width: min(62%, 340px); translate: -50% 0; }
 .passport { position: absolute; width: 138px; padding: 10px 8px 8px; text-align: center; background: var(--cream); color: var(--wine); border: 2.5px solid var(--wine); outline: 1px solid var(--wine); outline-offset: -7px; border-radius: 9px; box-shadow: 0 12px 28px rgb(30 8 14 / .38); }
 .passport b { display: block; font: 2.5rem/1 var(--display); }
@@ -181,20 +182,36 @@ footer { background: var(--wine-deep); color: #eadcd2; padding: 40px var(--gutte
 @media (max-width: 860px) {
   .cover { min-height: 0; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .hero-copy { padding: 20px 0 44px; }
-  .hero-art { height: 620px; min-height: 0; max-width: 460px; width: 100%; margin: 0 auto; }
-  .hero-art .phone { top: 20%; width: min(64%, 300px); }
+  .hero-copy { padding: 8px 0 28px; }
+  /* Phones: the portal stands on two steps, the phone fits inside it and the
+     pilgrim waits in the doorway below it (placed by site.js). */
+  .hero-art { height: 560px; min-height: 0; max-width: 460px; width: 100%; margin: 0 auto; }
+  .arch { inset: 0 0 44px; overflow: visible; }
+  .arch .floor { display: block; }
+  .hero-art .phone { top: 17%; width: min(52%, 196px); }
+  /* Smaller phones need smaller corners, or the screen's corners clip the
+     app bar icons and the tab bar. */
+  .phone { padding: 6px; border-radius: 22px; }
+  .phone img { border-radius: 16px; }
+  .passport.a { left: 0; top: 36%; }
+  .passport.b { right: 0; top: 56%; }
   .passport { width: 112px; }
   .passport b { font-size: 2rem; }
   .passport span { font-size: .62rem; }
   .route { display: block; }
+  /* Phones zigzag: the seal swaps sides from stage to stage, the phone sits
+     on the seal's opposite side, and the route crosses behind each phone. */
   .stage, .stage:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); padding-left: 52px; }
+  .stage:nth-of-type(even) { padding-left: 0; padding-right: 52px; }
   .stage > *, .stage:nth-of-type(even) > * { grid-column: 1 !important; grid-row: auto !important; }
-  .stage:nth-of-type(even) .stage-text { padding-left: 0; }
   .seal, .stage:nth-of-type(even) .seal { position: absolute; justify-self: start; left: -52px; top: -6px; width: 64px; height: 64px; translate: 0 0; }
+  .stage:nth-of-type(even) .seal { left: auto; right: 0; }
   .stage-text { padding-left: 20px !important; min-height: 64px; }
-  /* Same indent as the text, so the pilgrim's medal on the line clears the phone. */
-  .stage .phone { margin-top: 32px; margin-left: 20px; width: min(100% - 20px, 290px); }
+  .stage:nth-of-type(even) .stage-text { padding-left: 0 !important; padding-right: 20px; }
+  /* Centred on the page (the stage's one-sided padding is undone), narrow
+     enough that the route passes beside it. */
+  .stage .phone { margin-top: 32px; width: min(72%, 240px); justify-self: center; translate: -26px 0; }
+  .stage:nth-of-type(even) .phone { translate: 26px 0; }
   .own-in, .styles-in, .plan-grid { grid-template-columns: minmax(0, 1fr); }
   .picker { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 8px; }
   .picker .glyph { height: 86px; }

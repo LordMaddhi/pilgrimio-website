@@ -11,6 +11,7 @@
   var reveal = svg.querySelector('.reveal');
   var pilgrim = svg.querySelector('.pilgrim');
   var figure = pilgrim.querySelector('use');
+  var arch = document.querySelector('.arch');
   var length = 0;
   var facing = 1;
   var rest = 0;
@@ -34,6 +35,13 @@
   }
 
   function draw() {
+    // Phones: each seal sits level with the middle of its heading, however
+    // many lines the heading wraps to.
+    seals.forEach(function (s) {
+      var h = s.parentNode.querySelector('h2');
+      s.style.top = innerWidth > 860 || !h ? '' :
+        (h.getBoundingClientRect().top - s.parentNode.getBoundingClientRect().top + h.offsetHeight / 2 - s.offsetHeight / 2) + 'px';
+    });
     var box = stages.getBoundingClientRect();
     var points = seals.map(function (s) {
       var r = s.getBoundingClientRect();
@@ -43,11 +51,34 @@
     var first = points[0];
     var last = points[points.length - 1];
     // The walk starts up on the cover, where the pilgrim waits to be scrolled.
-    var d = 'M' + first[0] + ' ' + START + 'L' + first[0] + ' ' + first[1];
+    // On phones he waits in the portal's doorway and walks out of the church.
+    var d;
+    if (innerWidth > 860 || !arch) {
+      d = 'M' + first[0] + ' ' + START + 'L' + first[0] + ' ' + first[1];
+    } else {
+      var door = arch.getBoundingClientRect();
+      var dx = door.left - box.left + door.width / 2;
+      var dy = door.bottom - box.top - 34;
+      var turn = (dy + first[1]) / 2;
+      d = 'M' + dx + ' ' + dy + 'C' + dx + ' ' + turn + ' ' + first[0] + ' ' + turn + ' ' + first[0] + ' ' + first[1];
+    }
     for (var i = 1; i < points.length; i++) {
       var a = points[i - 1], b = points[i], mid = (a[1] + b[1]) / 2;
-      var bend = innerWidth > 860 ? (i % 2 ? 90 : -90) : 0;
-      d += 'C' + (a[0] + bend) + ' ' + mid + ' ' + (b[0] + bend) + ' ' + mid + ' ' + b[0] + ' ' + b[1];
+      if (innerWidth > 860) {
+        var bend = i % 2 ? 90 : -90;
+        d += 'C' + (a[0] + bend) + ' ' + mid + ' ' + (b[0] + bend) + ' ' + mid + ' ' + b[0] + ' ' + b[1];
+        continue;
+      }
+      // Phones: walk straight down beside the text and cross over only at
+      // the middle of the phone, so the turn is hidden behind it.
+      var phone = seals[i - 1].parentNode.querySelector('.phone');
+      if (phone) {
+        var r = phone.getBoundingClientRect();
+        mid = r.top - box.top + r.height / 2;
+      }
+      d += 'L' + a[0] + ' ' + (mid - 70) +
+        'C' + a[0] + ' ' + mid + ' ' + b[0] + ' ' + mid + ' ' + b[0] + ' ' + (mid + 70) +
+        'L' + b[0] + ' ' + b[1];
     }
     d += 'L' + last[0] + ' ' + box.height;
     svg.setAttribute('viewBox', '0 0 ' + box.width + ' ' + box.height);
