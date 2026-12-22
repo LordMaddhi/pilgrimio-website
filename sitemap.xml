@@ -32,4 +32,18 @@
     <loc>https://pilgrimio.com/datenschutz.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
+  <url>
+    <loc>https://pilgrimio.com/datenloeschung.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pilgrimio.com/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pilgrimio.com/en/data-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pilgrimio.com/datenloeschung.html"/>
+  </url>
+  <url>
+    <loc>https://pilgrimio.com/en/data-deletion.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pilgrimio.com/datenloeschung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pilgrimio.com/en/data-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pilgrimio.com/datenloeschung.html"/>
+  </url>
 </urlset>

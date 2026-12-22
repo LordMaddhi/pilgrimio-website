@@ -263,3 +263,6 @@ footer { background: var(--wine-deep); color: #eadcd2; padding: 40px var(--gutte
 .peek .brand svg { width: 30px; height: 36px; margin-bottom: 8px; }
 .peek .brand { font-size: 1.4rem; }
 @media (prefers-reduced-motion: reduce) { .peek, .peek.on { transition: none; } }
+.faq ul { margin: 0 0 .9rem; padding-left: 1.2em; list-style: disc; }
+.faq li { margin: .35rem 0; }
+.faq li::marker { color: var(--wine); }
