@@ -57,6 +57,14 @@ html { scrollbar-color: var(--wine) var(--cream); }
 .soon { display: inline-flex; flex-direction: column; margin-top: 2.2rem; padding: .75rem 1.5rem .8rem; border: 1.5px solid var(--gold); color: var(--gold); transform: rotate(-1.5deg); }
 .soon strong { font: 1.55rem/1.15 var(--display); }
 .soon span { font-size: 1.02rem; color: #f0dcb4; }
+/* Store link: the same stamp, now a way in. */
+.store { display: inline-grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; min-height: 48px; text-decoration: none; transition: background-color .2s, transform .2s; }
+.store svg { grid-row: span 2; width: 1.7rem; height: 1.7rem; fill: var(--gold); }
+.store:hover { background-color: rgb(224 189 120 / .12); transform: rotate(0deg); }
+.store-btn { display: inline-flex; align-items: center; gap: .7rem; min-height: 52px; margin-top: 1rem; padding: .6rem 1.6rem; border: 2px solid var(--gold); border-radius: 999px; color: var(--gold); font-weight: 600; text-decoration: none; transition: background-color .2s; }
+.store-btn svg, .close .store-btn svg { width: 1.2rem; height: 1.2rem; margin: 0; fill: currentColor; }
+.store-btn:hover { background-color: rgb(224 189 120 / .14); }
+@media (prefers-reduced-motion: reduce) { .store { transition: none; } }
 .hero-art { position: relative; align-self: end; height: min(84svh, 800px); min-height: 520px; }
 .arch { position: absolute; inset: 0 0 -2px; margin: auto; height: 100%; width: auto; max-width: 100%; fill: none; stroke: var(--gold); stroke-width: 2.5; }
 .arch path + path { stroke-width: 1; }
