@@ -46,9 +46,13 @@ html { scrollbar-color: var(--wine) var(--cream); }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .35' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .03 0 0 0 0 .05 0 0 0 .32 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23c)'/%3E%3C/svg%3E");
 }
 .cover { position: relative; color: var(--cream); min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; }
-.top { width: 100%; max-width: 1560px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 22px var(--gutter); position: relative; z-index: 3; }
+.top { width: 100%; max-width: 1560px; margin: 0 auto; display: flex; gap: 16px; justify-content: space-between; align-items: center; padding: 22px var(--gutter); position: relative; z-index: 3; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font: 1.6rem/1 var(--display); text-decoration: none; }
-.brand svg { width: 38px; height: 46px; margin-bottom: 11px; }
+.brand svg { width: 38px; height: 46px; margin-bottom: 11px; flex-shrink: 0; }
+/* Header menu: a few short words, room for "Wissen" later. */
+.top-nav { display: flex; align-items: center; gap: 4px clamp(14px, 3vw, 30px); }
+.top-nav > a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 4px; font-weight: 600; }
+.top-nav > a[aria-current="page"] { text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .lang { display: inline-flex; min-height: 44px; align-items: center; padding: 0 4px; font-weight: 600; }
 .hero { flex: 1; width: 100%; max-width: 1560px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(24px, 4vw, 64px); padding: 0 var(--gutter); }
 .hero-copy { align-self: center; padding: 24px 0 72px; }
@@ -242,3 +246,20 @@ footer { background: var(--wine-deep); color: #eadcd2; padding: 40px var(--gutte
   .tip-float { width: 52px; padding: 0; justify-content: center; }
   .tip-float span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
+/* FAQ: the legal layout with the questions set as headings. */
+.faq h2 { font-size: 1.45rem; margin: 2.2rem 0 .5rem; }
+.faq a { color: var(--wine); }
+.faq-intro { font-size: 1.12rem; }
+.faq .badge-row { margin-top: 2.6rem; margin-left: -16px; }
+/* The header copy that slides in when scrolling up (header.js). */
+.peek { position: fixed; top: -4px; padding-top: 4px; left: 0; right: 0; z-index: 8; color: var(--cream); box-shadow: 0 4px 14px rgb(40 12 18 / .25); transform: translateY(-105%); transition: transform .28s var(--ease), visibility 0s .28s; visibility: hidden; }
+/* Wine above the bar too, so a bouncing page, a moving address bar or
+   rounding on scaled screens (125 %, 150 %) never
+   shows the page through a gap at the top. The bar itself starts 4px above
+   the window for the same reason. */
+.peek::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 200px; background: inherit; }
+.peek.on { transform: none; visibility: visible; transition: transform .28s var(--ease); }
+.peek .top { padding-top: 10px; padding-bottom: 10px; }
+.peek .brand svg { width: 30px; height: 36px; margin-bottom: 8px; }
+.peek .brand { font-size: 1.4rem; }
+@media (prefers-reduced-motion: reduce) { .peek, .peek.on { transition: none; } }

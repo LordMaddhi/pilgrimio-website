@@ -8,7 +8,8 @@
 <meta name="theme-color" content="#682d38">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://pilgrimio.com/datenschutz.html">
-<link rel="stylesheet" href="site.css?v=11">
+<link rel="stylesheet" href="site.css?v=19">
+<script src="header.js?v=1" defer></script>
 <style>
   .policy { font-size: clamp(1.05rem, 1rem + .2vw, 1.15rem); line-height: 1.62; }
   .policy h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.6rem); margin: 0 0 .8rem; }
@@ -38,20 +39,24 @@
   .switch button { min-height: 44px; background: none; border: 0; color: var(--cream); padding: 0 16px; font: 600 1rem var(--text); cursor: pointer; }
   .switch button[aria-pressed="true"] { background: var(--cream); color: var(--wine); }
   .switch button:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+  @media (max-width: 420px) { .switch button { padding: 0 11px; } .top-nav { gap: 10px; } .top .brand { font-size: 0; gap: 0; } }
   [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <div class="cloth legal-top">
   <header class="top">
-    <a class="brand" href="./">
+    <a class="brand" href="./" aria-label="Pilgrimio, Startseite / Home">
       <svg viewBox="150 80 222 310" fill="none" stroke="currentColor" stroke-width="15" aria-hidden="true"><g transform="translate(-5 40)"><path d="M166 347V207Q166 150 261 116Q356 150 356 207V347Z"/><path d="M219 347V213A38 38 0 0 1 295 213A38 38 0 0 1 257 251H219"/><path d="M261 116V52M238 76H284"/><path d="M280 347V307A21 21 0 0 1 322 307V347" stroke-width="12"/></g></svg>
       Pilgrimio
     </a>
-    <div class="switch" role="group" aria-label="Sprache / Language">
+    <nav class="top-nav" aria-label="Menü / Menu">
+      <a href="faq.html">FAQ</a>
+      <div class="switch" role="group" aria-label="Sprache / Language">
       <button type="button" data-set="de" aria-pressed="true">Deutsch</button>
       <button type="button" data-set="en" aria-pressed="false">English</button>
     </div>
+    </nav>
   </header>
 </div>
 <main class="legal policy">
